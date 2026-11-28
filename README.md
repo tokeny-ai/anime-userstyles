@@ -1,5 +1,7 @@
 # anime-userstyles
 
+由 [Tokeny](https://tokeny-ai.com/?utm_source=github&utm_medium=readme&utm_campaign=anime-userstyles) 出品。Tokeny 是装在电脑上的 AI 工作台，官网：https://tokeny-ai.com
+
 把常用网站改成二次元风格的用户样式（UserStyle）。用 [Stylus](https://github.com/openstyles/stylus) 扩展安装（Chrome / Edge / Firefox）。
 
 | 网站 | 风格 | 安装 |
