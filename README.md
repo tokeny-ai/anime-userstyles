@@ -4,10 +4,28 @@
 
 | 网站 | 风格 | 安装 |
 |---|---|---|
-| B站 | 少女漫画杂志 | 即将上线 |
-| 微博 | 夏日汽水明信片 | 即将上线 |
-| 知乎 | 星空图书馆 | 即将上线 |
-| GitHub | 赛博终端 HUD | 即将上线 |
+| B站 | 少女漫画杂志 | [安装](https://github.com/tokeny-ai/anime-userstyles/raw/main/styles/bilibili.user.css) |
+| 微博 | 夏日汽水明信片 | [安装](https://github.com/tokeny-ai/anime-userstyles/raw/main/styles/weibo.user.css) |
+| 知乎 | 星空图书馆 | [安装](https://github.com/tokeny-ai/anime-userstyles/raw/main/styles/zhihu.user.css) |
+| GitHub | 赛博终端 HUD | [安装](https://github.com/tokeny-ai/anime-userstyles/raw/main/styles/github.user.css) |
+
+安装方法：先装好 Stylus 扩展，再点上表的“安装”链接，Stylus 会弹出安装页。
+
+### B站 · 少女漫画杂志
+
+![B站](screenshots/bilibili.jpg)
+
+### 微博 · 夏日汽水明信片
+
+![微博](screenshots/weibo.jpg)
+
+### 知乎 · 星空图书馆
+
+![知乎](screenshots/zhihu.jpg)
+
+### GitHub · 赛博终端 HUD
+
+![GitHub](screenshots/github.jpg)
 
 ## 图片
 
